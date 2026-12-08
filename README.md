@@ -1,4 +1,5 @@
-# 👋 Hi, I'm a Data Science & Machine Learning Enthusiast!
+# 👋 Hi, I'm Bhagyashri
+Data Science & Machine Learning Enthusiast!
 
 ### 💜 About Me
 - 📊 Passionate about Data Science and Machine Learning
